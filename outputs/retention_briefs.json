@@ -1,0 +1,152 @@
+[
+  {
+    "subscriber_id": "TP001582",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 36,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 1146.0
+  },
+  {
+    "subscriber_id": "TP000296",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 50,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 1097.0
+  },
+  {
+    "subscriber_id": "TP000252",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 13,
+    "failed_recharges_6m": 1,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 1097.0
+  },
+  {
+    "subscriber_id": "TP001795",
+    "risk_band": "High",
+    "recommended_action": "Offer a free add-on pack for 2 months.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 7,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 1097.0
+  },
+  {
+    "subscriber_id": "TP001232",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 22,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 1097.0
+  },
+  {
+    "subscriber_id": "TP000428",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 13,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 1097.0
+  },
+  {
+    "subscriber_id": "TP002149",
+    "risk_band": "High",
+    "recommended_action": "Offer a free add-on pack for 2 months.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 0,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 1048.0
+  },
+  {
+    "subscriber_id": "TP002317",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 56,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 1048.0
+  },
+  {
+    "subscriber_id": "TP002253",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 33,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 999.0
+  },
+  {
+    "subscriber_id": "TP001082",
+    "risk_band": "High",
+    "recommended_action": "Offer a free add-on pack for 2 months.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 1,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 946.0
+  },
+  {
+    "subscriber_id": "TP000211",
+    "risk_band": "High",
+    "recommended_action": "Offer a free add-on pack for 2 months.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 7,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 946.0
+  },
+  {
+    "subscriber_id": "TP000627",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 39,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 946.0
+  },
+  {
+    "subscriber_id": "TP000433",
+    "risk_band": "High",
+    "recommended_action": "Offer a free add-on pack for 2 months.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 9,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 946.0
+  },
+  {
+    "subscriber_id": "TP001475",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 23,
+    "failed_recharges_6m": 2,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 946.0
+  },
+  {
+    "subscriber_id": "TP000871",
+    "risk_band": "High",
+    "recommended_action": "Offer a loyalty discount of 15 percent on the next three recharges.",
+    "policy_source": "retention_offers_policy.txt",
+    "tenure_months": 59,
+    "failed_recharges_6m": 0,
+    "churn_probability": 1.0,
+    "revenue_at_risk_inr": 946.0
+  }
+]
