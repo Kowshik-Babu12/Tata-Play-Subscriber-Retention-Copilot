@@ -1,0 +1,151 @@
+ticket_id,subscriber_id,text,true_category
+T0001,TP001818,Can I switch to a cheaper plan?,plan_change
+T0002,TP001306,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0003,TP001336,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0004,TP000279,The bill shows an extra add-on pack that I never asked for.,billing
+T0005,TP001154,There is no signal on my set top box after the rain.,signal
+T0006,TP000639,My recharge of INR 299 failed but the money was deducted from my account.,billing
+T0007,TP000702,My recharge of INR 599 failed but the money was deducted from my account.,billing
+T0008,TP000834,There is no signal on my set top box after the rain.,signal
+T0009,TP002363,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0010,TP000132,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0011,TP001930,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0012,TP000237,I want to upgrade my plan from next cycle.,plan_change
+T0013,TP001599,My recharge of INR 999 failed but the money was deducted from my account.,billing
+T0014,TP002203,My recharge of INR 299 failed but the money was deducted from my account.,billing
+T0015,TP000690,Please remove the add-on pack from my plan.,plan_change
+T0016,TP001446,Kindly disconnect my set top box permanently.,cancellation
+T0017,TP001489,My recharge of INR 999 failed but the money was deducted from my account.,billing
+T0018,TP000733,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0019,TP000845,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0020,TP000720,The bill shows an extra add-on pack that I never asked for.,billing
+T0021,TP002258,Please remove the add-on pack from my plan.,plan_change
+T0022,TP000369,Can I switch to a cheaper plan?,plan_change
+T0023,TP000119,The bill shows an extra add-on pack that I never asked for.,billing
+T0024,TP000529,The picture keeps freezing on every channel since this morning.,signal
+T0025,TP001133,My recharge of INR 299 failed but the money was deducted from my account.,billing
+T0026,TP000581,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0027,TP000905,My recharge of INR 599 failed but the money was deducted from my account.,billing
+T0028,TP001248,The bill shows an extra add-on pack that I never asked for.,billing
+T0029,TP000420,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0030,TP000541,The picture keeps freezing on every channel since this morning.,signal
+T0031,TP001363,Please remove the add-on pack from my plan.,plan_change
+T0032,TP000360,Kindly disconnect my set top box permanently.,cancellation
+T0033,TP000311,I want to close my connection from next month.,cancellation
+T0034,TP001258,There is no signal on my set top box after the rain.,signal
+T0035,TP001443,There is no signal on my set top box after the rain.,signal
+T0036,TP000772,Kindly disconnect my set top box permanently.,cancellation
+T0037,TP000112,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0038,TP001285,My recharge of INR 449 failed but the money was deducted from my account.,billing
+T0039,TP000802,The bill shows an extra add-on pack that I never asked for.,billing
+T0040,TP001689,Can I switch to a cheaper plan?,plan_change
+T0041,TP002365,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0042,TP000765,I want to close my connection from next month.,cancellation
+T0043,TP000876,There is no signal on my set top box after the rain.,signal
+T0044,TP002176,Please remove the add-on pack from my plan.,plan_change
+T0045,TP002146,My recharge of INR 799 failed but the money was deducted from my account.,billing
+T0046,TP001175,The picture keeps freezing on every channel since this morning.,signal
+T0047,TP001671,Can I switch to a cheaper plan?,plan_change
+T0048,TP000464,There is no signal on my set top box after the rain.,signal
+T0049,TP000044,The bill shows an extra add-on pack that I never asked for.,billing
+T0050,TP000561,There is no signal on my set top box after the rain.,signal
+T0051,TP002192,My recharge of INR 299 failed but the money was deducted from my account.,billing
+T0052,TP001661,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0053,TP002104,My recharge of INR 799 failed but the money was deducted from my account.,billing
+T0054,TP000513,There is no signal on my set top box after the rain.,signal
+T0055,TP000075,Please remove the add-on pack from my plan.,plan_change
+T0056,TP001207,I want to close my connection from next month.,cancellation
+T0057,TP001633,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0058,TP001737,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0059,TP001128,The bill shows an extra add-on pack that I never asked for.,billing
+T0060,TP001112,My recharge of INR 599 failed but the money was deducted from my account.,billing
+T0061,TP002368,Kindly disconnect my set top box permanently.,cancellation
+T0062,TP000276,The picture keeps freezing on every channel since this morning.,signal
+T0063,TP001974,Can I switch to a cheaper plan?,plan_change
+T0064,TP002356,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0065,TP000272,The bill shows an extra add-on pack that I never asked for.,billing
+T0066,TP001754,There is no signal on my set top box after the rain.,signal
+T0067,TP001491,There is no signal on my set top box after the rain.,signal
+T0068,TP002130,Kindly disconnect my set top box permanently.,cancellation
+T0069,TP000484,Can I switch to a cheaper plan?,plan_change
+T0070,TP000992,The bill shows an extra add-on pack that I never asked for.,billing
+T0071,TP000893,The picture keeps freezing on every channel since this morning.,signal
+T0072,TP001569,I want to close my connection from next month.,cancellation
+T0073,TP001200,My recharge of INR 449 failed but the money was deducted from my account.,billing
+T0074,TP001426,Kindly disconnect my set top box permanently.,cancellation
+T0075,TP001975,I want to close my connection from next month.,cancellation
+T0076,TP002333,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0077,TP000967,The bill shows an extra add-on pack that I never asked for.,billing
+T0078,TP000984,The bill shows an extra add-on pack that I never asked for.,billing
+T0079,TP000429,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0080,TP002252,The picture keeps freezing on every channel since this morning.,signal
+T0081,TP001323,The picture keeps freezing on every channel since this morning.,signal
+T0082,TP001332,Can I switch to a cheaper plan?,plan_change
+T0083,TP001910,There is no signal on my set top box after the rain.,signal
+T0084,TP001651,I want to upgrade my plan from next cycle.,plan_change
+T0085,TP000738,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0086,TP001185,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0087,TP000509,There is no signal on my set top box after the rain.,signal
+T0088,TP000516,Please remove the add-on pack from my plan.,plan_change
+T0089,TP000326,There is no signal on my set top box after the rain.,signal
+T0090,TP000853,There is no signal on my set top box after the rain.,signal
+T0091,TP001909,Kindly disconnect my set top box permanently.,cancellation
+T0092,TP001289,The bill shows an extra add-on pack that I never asked for.,billing
+T0093,TP001268,The picture keeps freezing on every channel since this morning.,signal
+T0094,TP000141,I want to upgrade my plan from next cycle.,plan_change
+T0095,TP000401,Kindly disconnect my set top box permanently.,cancellation
+T0096,TP001051,My recharge of INR 449 failed but the money was deducted from my account.,billing
+T0097,TP002290,My recharge of INR 999 failed but the money was deducted from my account.,billing
+T0098,TP001845,My recharge of INR 799 failed but the money was deducted from my account.,billing
+T0099,TP000958,The bill shows an extra add-on pack that I never asked for.,billing
+T0100,TP000805,The picture keeps freezing on every channel since this morning.,signal
+T0101,TP000012,The picture keeps freezing on every channel since this morning.,signal
+T0102,TP002010,The picture keeps freezing on every channel since this morning.,signal
+T0103,TP001739,I want to upgrade my plan from next cycle.,plan_change
+T0104,TP001751,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0105,TP002258,Please remove the add-on pack from my plan.,plan_change
+T0106,TP001874,The bill shows an extra add-on pack that I never asked for.,billing
+T0107,TP002204,The bill shows an extra add-on pack that I never asked for.,billing
+T0108,TP000622,My recharge of INR 999 failed but the money was deducted from my account.,billing
+T0109,TP001266,The picture keeps freezing on every channel since this morning.,signal
+T0110,TP000598,The picture keeps freezing on every channel since this morning.,signal
+T0111,TP001098,The picture keeps freezing on every channel since this morning.,signal
+T0112,TP002347,My recharge of INR 299 failed but the money was deducted from my account.,billing
+T0113,TP002103,The picture keeps freezing on every channel since this morning.,signal
+T0114,TP000510,The bill shows an extra add-on pack that I never asked for.,billing
+T0115,TP000747,There is no signal on my set top box after the rain.,signal
+T0116,TP000677,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0117,TP001171,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0118,TP001453,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0119,TP001628,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0120,TP001448,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0121,TP002171,Can I switch to a cheaper plan?,plan_change
+T0122,TP001288,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0123,TP001088,The bill shows an extra add-on pack that I never asked for.,billing
+T0124,TP002221,"I was charged twice for the same recharge, please return the extra amount.",billing
+T0125,TP000742,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0126,TP000143,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0127,TP000439,I want to close my connection from next month.,cancellation
+T0128,TP001275,There is no signal on my set top box after the rain.,signal
+T0129,TP001956,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0130,TP002218,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0131,TP001076,My recharge of INR 799 failed but the money was deducted from my account.,billing
+T0132,TP001123,My recharge of INR 999 failed but the money was deducted from my account.,billing
+T0133,TP000518,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0134,TP000079,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0135,TP001195,The bill shows an extra add-on pack that I never asked for.,billing
+T0136,TP001626,The bill shows an extra add-on pack that I never asked for.,billing
+T0137,TP001498,The bill shows an extra add-on pack that I never asked for.,billing
+T0138,TP000986,"Please cancel my subscription, I am shifting abroad.",cancellation
+T0139,TP001996,My recharge of INR 599 failed but the money was deducted from my account.,billing
+T0140,TP001841,Please remove the add-on pack from my plan.,plan_change
+T0141,TP000953,The bill shows an extra add-on pack that I never asked for.,billing
+T0142,TP001563,The picture keeps freezing on every channel since this morning.,signal
+T0143,TP002212,I want to close my connection from next month.,cancellation
+T0144,TP001256,My recharge of INR 599 failed but the money was deducted from my account.,billing
+T0145,TP001921,There is no signal on my set top box after the rain.,signal
+T0146,TP001405,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0147,TP000542,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0148,TP001144,Channels show pixelation every evening and this is the third time I am calling.,signal
+T0149,TP002254,I want to upgrade my plan from next cycle.,plan_change
+T0150,TP001485,My recharge of INR 799 failed but the money was deducted from my account.,billing
